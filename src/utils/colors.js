@@ -28,10 +28,7 @@ class Color {
   }
 
   [Symbol.toPrimitive](hint) {
-    if (hint === 'number') {
-      return this.int;
-    }
-    return this.hex;
+    return hint === 'number' ? this.int : this.hex;
   }
 }
 
