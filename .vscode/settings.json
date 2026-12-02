@@ -10,4 +10,5 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "js/ts.preferences.importModuleSpecifier": "non-relative",
+  "js/ts.updateImportsOnFileMove.enabled": "always"
 }
